@@ -5,7 +5,6 @@
 <br />
 
 <!--- BADGES: START --->
-[![GitHub - License](https://img.shields.io/github/license/jalammar/ecco?logo=github&style=flat&color=green)][#github-license]
 [![PyPI - Latest Package Version](https://img.shields.io/pypi/v/ecco?logo=pypi&style=flat&color=orange)][#pypi-package]
 [![PyPI - Supported Python Versions](https://img.shields.io/pypi/pyversions/ecco?logo=pypi&style=flat&color=blue)][#pypi-package]
 [![Conda - Platform](https://img.shields.io/conda/pn/conda-forge/ecco?logo=anaconda&style=flat)][#conda-forge-package]
@@ -13,7 +12,7 @@
 [![Docs - GitHub.io](https://img.shields.io/static/v1?logo=readthedocs&style=flat&color=pink&label=docs&message=ecco)][#docs-package]
 
 
-[#github-license]: https://github.com/jalammar/ecco/blob/main/LICENSE
+[#github-license]:
 [#pypi-package]: https://pypi.org/project/ecco/
 [#conda-forge-package]: https://anaconda.org/conda-forge/ecco
 [#docs-package]: https://ecco.readthedocs.io/
@@ -23,7 +22,7 @@
 Ecco is a python library for exploring and explaining Natural Language Processing models using interactive visualizations. 
 
 
-Ecco provides multiple interfaces to aid the explanation and intuition of [Transformer](https//jalammar.github.io/illustrated-transformer/)-based language models. Read: [Interfaces for Explaining Transformer Language Models](https://jalammar.github.io/explaining-transformers/).
+Ecco provides multiple interfaces to aid the explanation and intuition of Transformer-based language models.
 
 Ecco runs inside Jupyter notebooks. It is built on top of [pytorch](https://pytorch.org/) and [transformers](https://github.com/huggingface/transformers).
 
@@ -34,7 +33,7 @@ Ecco is not concerned with training or fine-tuning models. Only exploring and un
 Documentation: [ecco.readthedocs.io](https://ecco.readthedocs.io/)
 
 ## Features
-- Support for a wide variety of language models (GPT2, BERT, RoBERTA, T5, T0, and others) [[notebook & instructions for adding more models](https://github.com/jalammar/ecco/blob/main/notebooks/Identifying%20model%20configuration.ipynb)].
+- Support for a wide variety of language models (GPT2, BERT, RoBERTA, T5, T0, and others) [[notebook & instructions for adding more models](notebooks/Identifying%20model%20configuration.ipynb)].
 - Ability to add your own **local models** (if they're based on Hugging Face pytorch models).
 - **Feature attribution** ([IntegratedGradients](https://arxiv.org/abs/1703.01365), [Saliency](https://arxiv.org/abs/1312.6034), [InputXGradient](https://arxiv.org/abs/1412.6815), [DeepLift](https://arxiv.org/abs/1704.02685), [DeepLiftShap](https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html), [GuidedBackprop](https://arxiv.org/abs/1412.6806), [GuidedGradCam](https://arxiv.org/abs/1610.02391), [Deconvolution](https://arxiv.org/abs/1311.2901), and [LRP](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) via [Captum](https://captum.ai/))
 - **Capture neuron activations** in the FFNN layer in the Transformer block
@@ -61,7 +60,7 @@ conda install -c conda-forge ecco
 ```
 
 ## Examples:
-You can run all these examples from this [[notebook](https://github.com/jalammar/ecco/blob/main/notebooks/readme.md%20examples.ipynb)] | [[colab](https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/readme.md%20examples.ipynb)].
+You can run all these examples from this [[notebook](notebooks/readme.md%20examples.ipynb)].
 ### What is the sentiment of this film review?
 <img src="https://ar.pegg.io/img/ecco/ecco-sentiment-1.png" width="500px" />
 
@@ -102,12 +101,10 @@ Read the paper:
 
 
 ## Tutorials
-- Video: [Take A Look Inside Language Models With Ecco](https://www.youtube.com/watch?v=rHrItfNeuh0). \[<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Language_Models_and_Ecco_PyData_Khobar.ipynb">Colab Notebook</a>]
+- Video: [Take A Look Inside Language Models With Ecco](https://www.youtube.com/watch?v=rHrItfNeuh0).
 
 
 ## How-to Guides
-- [Interfaces for Explaining Transformer Language Models](https://jalammar.github.io/explaining-transformers/)
-- [Finding the Words to Say: Hidden State Visualizations for Language Models](https://jalammar.github.io/hidden-states/)
 
 
 ## API Reference
@@ -117,37 +114,32 @@ The [API reference](https://ecco.readthedocs.io/en/main/api/ecco/) and the [arch
 
 <div class="container gallery" markdown="1">
 
-<p><strong>Predicted Tokens:</strong> View the model's prediction for the next token (with probability scores). See how the predictions evolved through the model's layers. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Output_Token_Scores.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Output_Token_Scores.ipynb">Colab</a>]</p>
+<p><strong>Predicted Tokens:</strong> View the model's prediction for the next token (with probability scores). See how the predictions evolved through the model's layers. [<a href="notebooks/Ecco_Output_Token_Scores.ipynb">Notebook</a>]</p>
 <img src="docs/img/layer_predictions_ex_london.png" width="400" />
 <hr />
-<p><strong>Rankings across layers:</strong> After the model picks an output token, Look back at how each layer ranked that token.  [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Colab</a>]</p>
+<p><strong>Rankings across layers:</strong> After the model picks an output token, Look back at how each layer ranked that token.  [<a href="notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Notebook</a>]</p>
 <img src="docs/img/rankings_ex_eu_1_widethumb.png" width="400"/>
 <hr />
-<p><strong>Layer Predictions:</strong>Compare the rankings of multiple tokens as candidates for a certain position in the sequence.  [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Comparing_Token_Rankings.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Comparing_Token_Rankings.ipynb">Colab</a>]</p>
+<p><strong>Layer Predictions:</strong>Compare the rankings of multiple tokens as candidates for a certain position in the sequence.  [<a href="notebooks/Ecco_Comparing_Token_Rankings.ipynb">Notebook</a>]</p>
 <img src="docs/img/rankings_watch_ex_is_are_widethumb.png" width="400" />
 <hr />
-<p><strong>Primary Attributions:</strong> How much did each input token contribute to producing the output token?   [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Primary_Attributions.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Primary_Attributions.ipynb">Colab</a>]
+<p><strong>Primary Attributions:</strong> How much did each input token contribute to producing the output token?   [<a href="notebooks/Ecco_Primary_Attributions.ipynb">Notebook</a>]
 </p>
 <img src="docs/img/saliency_ex_1_thumbwide.png" width="400"/>
 
 <hr />
-<p><strong>Detailed Primary Attributions:</strong> See more precise input attributions values using the detailed view. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Primary_Attributions.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Primary_Attributions.ipynb">Colab</a>]
+<p><strong>Detailed Primary Attributions:</strong> See more precise input attributions values using the detailed view. [<a href="notebooks/Ecco_Primary_Attributions.ipynb">Notebook</a>]
 </p>
 <img src="docs/img/saliency_ex_2_thumbwide.png" width="400"/>
 
 <hr />
-<p><strong>Neuron Activation Analysis:</strong> Examine underlying patterns in neuron activations using non-negative matrix factorization. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Neuron_Factors.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Neuron_Factors.ipynb">Colab</a>]</p>
+<p><strong>Neuron Activation Analysis:</strong> Examine underlying patterns in neuron activations using non-negative matrix factorization. [<a href="notebooks/Ecco_Neuron_Factors.ipynb">Notebook</a>]</p>
 <img src="docs/img/nmf_ex_1_widethumb.png" width="400"/>
 
 </div>
 
 ## Getting Help
 Having trouble?
-
-- The [Discussion](https://github.com/jalammar/ecco/discussions) board might have some relevant information. If not, you can post your questions there.
-- Report bugs at Ecco's [issue tracker](https://github.com/jalammar/ecco/issues)
-
-
 
 Bibtex for citations:
 ```bibtex

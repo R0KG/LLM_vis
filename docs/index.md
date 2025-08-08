@@ -24,12 +24,10 @@ conda install -c conda-forge ecco
 ```
 
 ## Tutorials
-- Video: [Take A Look Inside Language Models With Ecco](https://www.youtube.com/watch?v=rHrItfNeuh0). \[<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Language_Models_and_Ecco_PyData_Khobar.ipynb">Colab Notebook</a>]
+- Video: Take A Look Inside Language Models With Ecco
 
 
 ## How-to Guides
-- [Interfaces for Explaining Transformer Language Models](https://jalammar.github.io/explaining-transformers/)
-- [Finding the Words to Say: Hidden State Visualizations for Language Models](https://jalammar.github.io/hidden-states/)
 
 
 ## API Reference
@@ -39,32 +37,29 @@ The [API reference](api/ecco) and the [architecture](architecture) page explain 
 
 <div class="container gallery" markdown="1">
 
-<p><strong>Predicted Tokens:</strong> View the model's prediction for the next token (with probability scores). See how the predictions evolved through the model's layers. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Output_Token_Scores.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Output_Token_Scores.ipynb">Colab</a>]</p>
+<p><strong>Predicted Tokens:</strong> View the model's prediction for the next token (with probability scores). See how the predictions evolved through the model's layers. [<a href="../notebooks/Ecco_Output_Token_Scores.ipynb">Notebook</a>]</p>
 <img src="img/layer_predictions_ex_london.png" />
 <hr />
-<p><strong>Rankings across layers:</strong> After the model picks an output token, Look back at how each layer ranked that token.  [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Colab</a>]</p>
+<p><strong>Rankings across layers:</strong> After the model picks an output token, Look back at how each layer ranked that token.  [<a href="../notebooks/Ecco_Evolution_of_Selected_Token.ipynb">Notebook</a>]</p>
 <img src="img/rankings_ex_eu_1_widethumb.png" />
 <hr />
-<p><strong>Layer Predictions:</strong>Compare the rankings of multiple tokens as candidates for a certain position in the sequence.  [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Comparing_Token_Rankings.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Comparing_Token_Rankings.ipynb">Colab</a>]</p>
+<p><strong>Layer Predictions:</strong>Compare the rankings of multiple tokens as candidates for a certain position in the sequence.  [<a href="../notebooks/Ecco_Comparing_Token_Rankings.ipynb">Notebook</a>]</p>
 <img src="img/rankings_watch_ex_is_are_widethumb.png" />
 <hr />
-<p><strong>Input Saliency:</strong> How much did each input token contribute to producing the output token?   [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Input_Saliency.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Input_Saliency.ipynb">Colab</a>]
+<p><strong>Input Saliency:</strong> How much did each input token contribute to producing the output token?   [<a href="../notebooks/Ecco_Input_Saliency.ipynb">Notebook</a>]
 </p>
 <img src="img/saliency_ex_1_thumbwide.png" />
 
 <hr />
-<p><strong>Detailed Saliency:</strong> See more precise input saliency values using the detailed view. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Input_Saliency.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Input_Saliency.ipynb">Colab</a>]
+<p><strong>Detailed Saliency:</strong> See more precise input saliency values using the detailed view. [<a href="../notebooks/Ecco_Input_Saliency.ipynb">Notebook</a>]
 </p>
 <img src="img/saliency_ex_2_thumbwide.png" />
 
 <hr />
-<p><strong>Neuron Activation Analysis:</strong> Examine underlying patterns in neuron activations using non-negative matrix factorization. [<a href="https://github.com/jalammar/ecco/blob/main/notebooks/Ecco_Neuron_Factors.ipynb">Notebook</a>] [<a href="https://colab.research.google.com/github/jalammar/ecco/blob/main/notebooks/Ecco_Neuron_Factors.ipynb">Colab</a>]</p>
+<p><strong>Neuron Activation Analysis:</strong> Examine underlying patterns in neuron activations using non-negative matrix factorization. [<a href="../notebooks/Ecco_Neuron_Factors.ipynb">Notebook</a>]</p>
 <img src="img/nmf_ex_1_widethumb.png" />
 
 </div>
 
 ## Getting Help
 Having trouble?
-
-- The [Discussion](https://github.com/jalammar/ecco/discussions) board might have some relevant information. If not, you can post your questions there.
-- Report bugs at Ecco's [issue tracker](https://github.com/jalammar/ecco/issues)

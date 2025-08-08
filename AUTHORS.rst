@@ -2,4 +2,4 @@
 Authors
 =======
 
-* Jay Alammar - https://jalammar.github.io
+* Roman Merkulov

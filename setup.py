@@ -32,9 +32,8 @@ setup(
         re.compile('^.. start-badges.*^.. end-badges', re.M | re.S).sub('', read('README.rst')),
         re.sub(':[a-z]+:`~?(.*?)`', r'``\1``', read('CHANGELOG.rst'))
     ),
-    author='Jay Alammar',
+    author='Roman Merkulov',
     author_email='alammar@gmail.com',
-    url='https://github.com/jalammar/ecco',
     packages=find_packages('src'),
     package_dir={'': 'src'},
     py_modules=[splitext(basename(path))[0] for path in glob('src/*.py')],
@@ -58,10 +57,7 @@ setup(
         'Programming Language :: Python :: Implementation :: PyPy',
         'Topic :: Utilities',
     ],
-    project_urls={
-        'Changelog': 'https://github.com/jalammar/ecco/blob/master/CHANGELOG.rst',
-        'Issue Tracker': 'https://github.com/jalammar/ecco/issues',
-    },
+    # project_urls intentionally omitted to remove links to the original author's GitHub
     keywords=[
         'Natural Language Processing', 'Explainable AI', 'keyword3',
     ],
